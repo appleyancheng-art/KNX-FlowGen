@@ -8,6 +8,19 @@
 
 [下载正式版](https://github.com/appleyancheng-art/KNX-FlowGen/releases/latest) · [官方网站与在线体验](http://knxflowgen.top:9920/ff/) · [购买激活码](https://68n.cn/E3Snb) · [中文手册](docs/KNX_FlowGen_User_Manual_CN.pdf) · [English manual](docs/KNX_FlowGen_User_Manual_EN.pdf)
 
+## 各就各位
+
+遮阳、空调、新风、照明、感应和地暖，各有自己的组地址。[到官网观看 40 秒宣传片](http://knxflowgen.top:9920/ff/) · [直接播放高清版](http://knxflowgen.top:9920/ff/assets/premiere/film.mp4)
+
+<a href="http://knxflowgen.top:9920/ff/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/premiere/desktop-dark.jpg">
+    <img src="assets/premiere/desktop.jpg" alt="KNX FlowGen 各就各位，前往官网观看影片" width="100%">
+  </picture>
+</a>
+
+## KNX FlowGen 2.0 正式版
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/posters/dark-zh-preview.jpg">
   <source media="(prefers-color-scheme: light)" srcset="assets/posters/light-zh-preview.jpg">
