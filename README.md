@@ -2,11 +2,13 @@
 
 # KNX FlowGen 2.0
 
-**规划更清晰，交付更从容。**
+**KNX 组地址规划与交付** · Windows 10 / 11 · [文档更新 2026-12-16](CHANGELOG.md)
 
-面向 KNX 工程师、智能家居集成商与现场调试人员的 Windows 组地址规划与交付工具。从设备规划、现场记录和 ETS6 XML 出发，把命名、地址、网关适配与交付资料连在一起。
+KNX FlowGen 把设备、房间、功能和组地址整理成一份工程数据。可以从头规划，也能沿用实测地址或 ETS6 导出的 XML，复核后生成网关配置和 PDF、Excel 交付清单。
 
-[下载正式版](https://github.com/appleyancheng-art/KNX-FlowGen/releases/latest) · [官方网站与在线体验](http://knxflowgen.top:9920/ff/) · [购买激活码](https://68n.cn/E3Snb) · [中文手册](docs/KNX_FlowGen_User_Manual_CN.pdf) · [English manual](docs/KNX_FlowGen_User_Manual_EN.pdf)
+[下载正式版](https://github.com/appleyancheng-art/KNX-FlowGen/releases/latest) · [官方网站与在线体验](http://knxflowgen.top:9920/ff/) · [购买激活码](https://68n.cn/E3Snb) · [中文手册](docs/KNX_FlowGen_User_Manual_CN.pdf) · [英文手册](docs/KNX_FlowGen_User_Manual_EN.pdf)
+
+首次安装请在 [Releases 下载页](https://github.com/appleyancheng-art/KNX-FlowGen/releases/latest)选择 **`KNX_FlowGen_Setup_v2.0.0.exe`**。需要授权激活。已有工程可先看[三种导入与规划方式](#start)，选网关前查看[五个平台的适配说明](docs/ADAPTERS.md)。[安装与激活](#下载与开始使用) · [常见问题](docs/FAQ.md)
 
 ## 各就各位
 
@@ -29,6 +31,8 @@
 
 这里展示的是**官网已上线的 2.0 正式版（2026-09-22 修订）**。GitHub 安装包与官网下载文件的 SHA-256 完全一致。软件面向 **Windows 10 / 11**；海报中的电脑与工程场景为合成展示，平台支持以软件说明为准。
 
+<a id="start"></a>
+
 ## 三种起点，一条交付路径
 
 | 项目情况 | 从哪里开始 | 接下来可以做什么 |
@@ -41,7 +45,7 @@
 
 ## 看见完整工作流程
 
-以下为官网的完整中文界面图库。点击图片可查看原图；英文界面见后面的 English gallery。
+以下为官网的完整中文界面图库。点击图片可查看原图；英文界面截图收在下方的英文界面图库中。
 
 ### 01 · 设备规划：从功能点开始
 
@@ -105,12 +109,14 @@
 
 来源与设备可在适配中心选择，房间和必要参数可在导出前复核。各网关支持范围以目标模板和映射规则为准，未映射功能会提示。详见[适配说明](docs/ADAPTERS.md)。
 
-## English interface gallery
+## 英文界面图库 · English interface gallery
+
+这里收录了 2.0 正式版的八张英文界面截图，方便中英文工作环境下对照操作。
 
 KNX FlowGen is a Windows tool for KNX group-address planning, field-record imports, ETS6 XML conversion, gateway adaptation and project handover. The screenshots below show the English interface of the published 2.0 release.
 
 <details>
-<summary>View all 8 English screenshots / 展开完整英文界面</summary>
+<summary>展开八张英文界面截图 · View all 8 English screenshots</summary>
 
 ### 01 · Device planning and address suggestions
 
